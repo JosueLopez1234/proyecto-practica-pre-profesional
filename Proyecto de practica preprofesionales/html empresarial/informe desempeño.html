@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informe de Desempeño - ULEAM</title>
+    <link rel="stylesheet" href="../css/estructura pagina/base.css">
+    <link rel="stylesheet" href="../css/estructura pagina/header.css">
+    <link rel="stylesheet" href="../css/estructura pagina/contenido.css">
+    <link rel="stylesheet" href="../css/informe desempeño.css">
+    <link rel="stylesheet" href="../css/componentes/filtros.css">
+    <link rel="stylesheet" href="../css/componentes/barra de progreso.css">
+    <link rel="stylesheet" href="../css/componentes/tablas.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo-section">
+                <div class="logo">
+                    <img src="../imagenes/logo uleam.png" alt="Logo ULEAM">
+                </div>
+            </div>
+            <div class="title-section">
+                <h1 class="main-title">Practicas Pre-Profesionales</h1>
+            </div>
+            <div class="carnet">
+                <img src="../imagenes/icono admin.png" alt="Carnet_Usuario">
+            </div>
+            <div class="icono_puerta">
+                <img src="../imagenes/salida puerta.png" alt="Puerta">
+            </div>
+        </header>
+
+        <main class="contenido">
+            <h2 class="bienvenido"> Informe de Desempeño</h2>
+
+            <!-- Filtros -->
+            <div class="filtros-section">
+                <div class="filtro-campo">
+                    <label class="filtro-label">Periodo</label>
+                    <select class="filtro-select" id="filtroPeriodo">
+                        <option value="actual">Mes actual</option>
+                        <option value="ultimo">Último mes</option>
+                        <option value="trimestre">Último trimestre</option>
+                        <option value="semestre">Último semestre</option>
+                        <option value="anual">Año completo</option>
+                    </select>
+                </div>
+                <div class="filtro-campo">
+                    <label class="filtro-label">Practicante</label>
+                    <select class="filtro-select" id="filtroPracticante">
+                        <option value="todos">Todos los practicantes</option>
+                        <option value="eduardo">Eduardo López</option>
+                        <option value="andrea">Andrea Salazar</option>
+                        <option value="jorge">Jorge Mendoza</option>
+                        <option value="karla">Karla Vera</option>
+                    </select>
+                </div>
+                <div class="filtro-campo">
+                    <label class="filtro-label">Área</label>
+                    <select class="filtro-select" id="filtroArea">
+                        <option value="todas">Todas las áreas</option>
+                        <option value="mantenimiento">Mantenimiento</option>
+                        <option value="soporte">Soporte Técnico</option>
+                        <option value="instalaciones">Instalaciones</option>
+                        <option value="calidad">Control de Calidad</option>
+                    </select>
+                </div>
+                <button class="boton-generar" onclick="actualizarInforme()"> Generar Informe</button>
+            </div>
+
+            <!-- Resumen de Estadísticas -->
+            <div class="resumen-cards">
+                <div class="card-resumen">
+                    <div class="card-titulo">PROMEDIO GENERAL</div>
+                    <div class="card-valor">4.2</div>
+                    <div class="card-descripcion">de 5.0 puntos</div>
+                </div>
+                <div class="card-resumen">
+                    <div class="card-titulo">HORAS COMPLETADAS</div>
+                    <div class="card-valor">475</div>
+                    <div class="card-descripcion">de 960 horas totales</div>
+                </div>
+                <div class="card-resumen">
+                    <div class="card-titulo">ACTIVIDADES</div>
+                    <div class="card-valor">28</div>
+                    <div class="card-descripcion">registradas este mes</div>
+                </div>
+                <div class="card-resumen">
+                    <div class="card-titulo">TASA DE ASISTENCIA</div>
+                    <div class="card-valor">96%</div>
+                    <div class="card-descripcion">puntualidad excelente</div>
+                </div>
+            </div>
+
+            <!-- Tabla de Desempeño -->
+            <div class="tabla-section">
+                <h3 class="tabla-titulo">Desempeño por Practicante</h3>
+                <table class="tabla-desempeno">
+                    <thead>
+                        <tr>
+                            <th>Practicante</th>
+                            <th>Área</th>
+                            <th>Horas</th>
+                            <th>Progreso</th>
+                            <th>Calificación</th>
+                            <th>Desempeño</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <span class="avatar-tabla">EL</span>
+                                <strong>Eduardo López</strong>
+                            </td>
+                            <td>Mantenimiento Eléctrico</td>
+                            <td>120/240</td>
+                            <td>
+                                50%
+                                <div class="barra-progreso-wrapper">
+                                    <div class="barra-progreso" style="width: 50%"></div>
+                                </div>
+                            </td>
+                            <td><strong>4.5</strong>/5.0</td>
+                            <td><span class="badge badge-excelente">Excelente</span></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <span class="avatar-tabla">AS</span>
+                                <strong>Andrea Salazar</strong>
+                            </td>
+                            <td>Soporte Técnico</td>
+                            <td>95/240</td>
+                            <td>
+                                40%
+                                <div class="barra-progreso-wrapper">
+                                    <div class="barra-progreso" style="width: 40%"></div>
+                                </div>
+                            </td>
+                            <td><strong>4.2</strong>/5.0</td>
+                            <td><span class="badge badge-muy-bueno">Muy Bueno</span></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <span class="avatar-tabla">JM</span>
+                                <strong>Jorge Mendoza</strong>
+                            </td>
+                            <td>Instalaciones</td>
+                            <td>150/240</td>
+                            <td>
+                                62%
+                                <div class="barra-progreso-wrapper">
+                                    <div class="barra-progreso" style="width: 62%"></div>
+                                </div>
+                            </td>
+                            <td><strong>4.7</strong>/5.0</td>
+                            <td><span class="badge badge-excelente">Excelente</span></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <span class="avatar-tabla">KV</span>
+                                <strong>Karla Vera</strong>
+                            </td>
+                            <td>Control de Calidad</td>
+                            <td>110/240</td>
+                            <td>
+                                46%
+                                <div class="barra-progreso-wrapper">
+                                    <div class="barra-progreso" style="width: 46%"></div>
+                                </div>
+                            </td>
+                            <td><strong>3.8</strong>/5.0</td>
+                            <td><span class="badge badge-bueno">Bueno</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <!-- Botones de Acciones -->
+            <div class="botones-acciones">
+                <button class="boton-accion boton-pdf" onclick="descargarPDF()"> Descargar PDF</button>
+                <button class="boton-accion boton-excel" onclick="descargarExcel()"> Exportar a Excel</button>
+                <button class="boton-accion boton-imprimir" onclick="window.print()"> Imprimir</button>
+            </div>
+        </main>
+    </div>
+
+    <script src="../javascript/desempeño.js"></script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+.form-actividad {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .campo-formulario {
+            margin-bottom: 25px;
+        }
+
+        .label-formulario {
+            display: block;
+            font-weight: bold;
+            color: #2c3e50;
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+
+        .input-formulario,
+        .select-formulario,
+        .textarea-formulario {
+            width: 100%;
+            padding: 12px 20px;
+            border: 2px solid #e8e8e8;
+            border-radius: 8px;
+            font-size: 15px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #2c3e50;
+            transition: border 0.3s;
+        }
+
+        .input-formulario:focus,
+        .select-formulario:focus,
+        .textarea-formulario:focus {
+            outline: none;
+            border-color: #e74c3c;
+        }
+
+        .textarea-formulario {
+            min-height: 150px;
+            resize: vertical;
+        }
+
+        .campo-doble {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .botones-formulario {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            margin-top: 40px;
+        }
+
+        .boton-enviar,
+        .boton-cancelar {
+            padding: 15px 40px;
+            border: none;
+            border-radius: 30px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .boton-enviar {
+            background: linear-gradient(135deg, #27ae60 0%, #229954 100%);
+            color: white;
+            box-shadow: 0 4px 15px rgba(39, 174, 96, 0.3);
+        }
+
+        .boton-enviar:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(39, 174, 96, 0.4);
+        }
+
+        .boton-cancelar {
+            background: linear-gradient(135deg, #95a5a6 0%, #7f8c8d 100%);
+            color: white;
+            box-shadow: 0 4px 15px rgba(149, 165, 166, 0.3);
+        }
+
+        .boton-cancelar:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(149, 165, 166, 0.4);
+        }
+
+        .mensaje-exito {
+            background: #27ae60;
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            font-size: 18px;
+            font-weight: bold;
+            margin-top: 20px;
+            display: none;
+        }
+
+        .campo-info {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #e74c3c;
+            margin-bottom: 25px;
+        }
+
+        .campo-info p {
+            margin: 5px 0;
+            color: #555;
+        }
+
+        .campo-info strong {
+            color: #2c3e50;
+        }
+
+        @media (max-width: 768px) {
+            .campo-doble {
+                grid-template-columns: 1fr;
+            }
+        }

@@ -1,0 +1,249 @@
+/* Estilos para subir documentos */
+
+.header-documentos {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.titulo-documentos {
+    font-size: 32px;
+    font-weight: bold;
+    color: #e74c3c;
+    text-align: left;
+}
+
+.btn-cerrar {
+    width: 50px;
+    height: 50px;
+    border: none;
+    background: #2c3e50;
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s;
+}
+
+.btn-cerrar:hover {
+    background: #e74c3c;
+    transform: rotate(90deg);
+}
+
+.subtitulo-documentos {
+    font-size: 18px;
+    font-style: italic;
+    color: #555;
+    margin-bottom: 40px;
+}
+
+.formulario-documentos {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Sección de adjunto */
+.seccion-adjunto {
+    margin-bottom: 40px;
+}
+
+.label-adjunto {
+    font-size: 22px;
+    font-weight: bold;
+    color: #2c3e50;
+    margin-bottom: 20px;
+    display: block;
+}
+
+.zona-upload {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.btn-seleccionar {
+    background: linear-gradient(135deg, #ff6b6b 0%, #e74c3c 100%);
+    color: white;
+    border: none;
+    padding: 15px 35px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: transform 0.2s, box-shadow 0.3s;
+    box-shadow: 0 4px 15px rgba(231, 76, 60, 0.3);
+}
+
+.btn-seleccionar:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(231, 76, 60, 0.4);
+}
+
+.estado-archivo {
+    font-size: 15px;
+    color: #7f8c8d;
+    font-style: italic;
+}
+
+.estado-archivo.archivo-cargado {
+    color: #27ae60;
+    font-weight: bold;
+}
+
+/* Campos del formulario */
+.campo-documento {
+    margin-bottom: 30px;
+}
+
+.label-documento {
+    font-size: 20px;
+    font-weight: bold;
+    color: #2c3e50;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.textarea-documento {
+    width: 100%;
+    min-height: 120px;
+    padding: 15px 20px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    resize: vertical;
+    transition: border-color 0.3s;
+}
+
+.textarea-documento:focus {
+    outline: none;
+    border-color: #e74c3c;
+}
+
+.textarea-documento::placeholder {
+    color: #999;
+    font-style: italic;
+}
+
+.input-documento {
+    width: 100%;
+    padding: 15px 20px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f9f9f9;
+    color: #2c3e50;
+    font-weight: 600;
+}
+
+.input-documento:read-only {
+    background: #e8e8e8;
+    cursor: not-allowed;
+}
+
+/* Botón enviar */
+.boton-enviar-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.btn-enviar-doc {
+    background: linear-gradient(135deg, #ff6b6b 0%, #e74c3c 100%);
+    color: white;
+    border: none;
+    padding: 18px 80px;
+    border-radius: 35px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.3s;
+    box-shadow: 0 6px 20px rgba(231, 76, 60, 0.4);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.btn-enviar-doc:hover {
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 8px 25px rgba(231, 76, 60, 0.5);
+}
+
+/* Mensaje de éxito */
+.mensaje-exito-doc {
+    background: #27ae60;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 30px;
+    animation: fadeInDoc 0.5s;
+}
+
+@keyframes fadeInDoc {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Alerta de validación */
+.alerta-validacion {
+    background: #e74c3c;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    display: none;
+    animation: shake 0.5s;
+}
+
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-10px); }
+    75% { transform: translateX(10px); }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .header-documentos {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+    
+    .titulo-documentos {
+        text-align: center;
+    }
+    
+    .zona-upload {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .btn-seleccionar {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .btn-enviar-doc {
+        width: 100%;
+        justify-content: center;
+    }
+}

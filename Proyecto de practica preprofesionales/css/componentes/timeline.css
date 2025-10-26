@@ -1,0 +1,51 @@
+/* Estilos de línea de tiempo */
+.timeline-section {
+    margin-top: 40px;
+}
+
+.timeline-title {
+    font-size: 24px;
+    font-weight: bold;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+.timeline-item {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+    padding: 15px;
+    background: #fff;
+    border-left: 4px solid #e74c3c;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    border-radius: 5px;
+}
+
+.timeline-icon {
+    font-size: 40px;
+    min-width: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.timeline-icon img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+.timeline-content {
+    flex: 1;
+}
+
+.timeline-date {
+    color: #e74c3c;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.timeline-activity {
+    color: #2c3e50;
+    font-size: 16px;
+}

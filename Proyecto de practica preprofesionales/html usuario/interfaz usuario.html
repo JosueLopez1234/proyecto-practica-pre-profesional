@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio de Sesión - ULEAM</title>
+    <link rel="stylesheet" href="../css/usuarios/login.css">
+    <link rel="stylesheet" href="../css/usuarios/boton login.css">
+    <link rel="stylesheet" href="../css/usuarios/formulario.css">
+    <link rel="stylesheet" href="../css/usuarios/informacion.css">
+</head>
+<body>
+    <div class="login-container">
+        <!-- Lado izquierdo - Información -->
+        <div class="login-left">
+            <div class="logo-container">
+                <img src="../imagenes/logo uleam.png" alt="Logo ULEAM" class="logo-login">
+                <h1 class="universidad-nombre">ULEAM</h1>
+                <p class="universidad-completo">UNIVERSIDAD LAICA<br>ELOY ALFARO DE MANABÍ</p>
+            </div>
+            <div class="descripcion">
+                <h2>Sistema de Gestión de</h2>
+                <h1>Prácticas Pre-Profesionales</h1>
+                <p>Plataforma integral para la gestión, seguimiento y evaluación de prácticas estudiantiles</p>
+            </div>
+        </div>
+
+        <!-- Lado derecho - Formulario -->
+        <div class="login-right">
+            <div class="login-form-container">
+                <h2 class="login-titulo">Iniciar Sesión</h2>
+                <p class="login-subtitulo">Ingresa tus credenciales para acceder</p>
+
+                <form id="loginForm" class="login-form">
+                    <div class="form-group">
+                        <label for="tipoUsuario" class="form-label">Tipo de Usuario</label>
+                        <select id="tipoUsuario" name="tipoUsuario" class="form-input" required>
+                            <option value="">Seleccionar...</option>
+                            <option value="estudiante">Estudiante</option>
+                            <option value="tutor_academico">Tutor Académico</option>
+                            <option value="tutor_empresarial">Tutor Empresarial</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="usuario" class="form-label">Usuario</label>
+                        <input 
+                            type="text" 
+                            id="usuario" 
+                            name="usuario" 
+                            class="form-input" 
+                            placeholder="Ingresa tu usuario o correo"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password" class="form-label">Contraseña</label>
+                        <div class="password-container">
+                            <input 
+                                type="password" 
+                                id="password" 
+                                name="password" 
+                                class="form-input" 
+                                placeholder="Ingresa tu contraseña"
+                                required
+                            >
+                            <button type="button" class="toggle-password" onclick="togglePassword()" title="Mostrar contraseña">
+                                <img src="../imagenes/ojo abierto.png" alt="Mostrar" style="width: 20px; height: 20px;">
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="form-options">
+                        <label class="remember-me">
+                            <input type="checkbox" id="recordarme" name="recordarme">
+                            <span>Recordarme</span>
+                        </label>
+                        <a href="#" class="forgot-password" onclick="recuperarPassword()">¿Olvidaste tu contraseña?</a>
+                    </div>
+
+                    <button type="submit" class="btn-login">
+                        Ingresar
+                    </button>
+                </form>
+
+                <div class="login-footer">
+                    <p>¿No tienes cuenta? <a href="#" onclick="registrarse()">Regístrate aquí</a></p>
+                </div>
+
+                <!-- Mensaje de error -->
+                <div id="mensajeError" class="mensaje-error" style="display: none;">
+                    <p> Usuario o contraseña incorrectos</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="../javascript/login.js"></script>
+</body>
+</html>

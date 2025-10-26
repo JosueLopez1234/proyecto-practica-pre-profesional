@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión Documentos - Tutor Académico</title>
+    <link rel="stylesheet" href="../css/estructura pagina/base.css">
+    <link rel="stylesheet" href="../css/estructura pagina/header.css">
+    <link rel="stylesheet" href="../css/estructura pagina/contenido.css">
+    <link rel="stylesheet" href="../css/gestion tutor.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo-section">
+                <div class="logo">
+                    <img src="../imagenes/logo uleam.png" alt="Logo ULEAM">
+                </div>
+            </div>
+            <div class="title-section">
+                <h1 class="main-title">Prácticas Pre-Profesionales</h1>
+            </div>
+            <div class="carnet">
+                <img src="../imagenes/icono admin.png" alt="Tutor">
+            </div>
+            <div class="icono_puerta">
+                <img src="../imagenes/salida puerta.png" alt="Cerrar sesión">
+            </div>
+        </header>
+
+        <main class="contenido">
+            <h2 class="titulo-gestion">Revisión de documentos de estudiantes</h2>
+
+            <div class="tabla-container">
+                <table class="tabla-documentos">
+                    <thead>
+                        <tr>
+                            <th>Estudiante</th>
+                            <th>Tipo de Documento</th>
+                            <th>Fecha de Entrega</th>
+                            <th>Estado</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tablaDocumentosTutor"></tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+
+    <!-- Modal de revisión -->
+    <div class="modal-documento" id="modalDocumento" style="display: none;">
+        <div class="modal-documento-content">
+            <span class="cerrar-modal" onclick="cerrarModal()">&times;</span>
+            <h3 id="tituloDocumento">Documento del Estudiante</h3>
+            <div class="documento-preview">
+                <iframe id="documentoFrame" style="width: 100%; height: 400px; border: 1px solid #ddd;"></iframe>
+            </div>
+            <textarea id="comentariosTutor" class="input-comentario" placeholder="Escribe tus observaciones..."></textarea>
+            <div class="modal-botones">
+                <button class="btn-aprobar" onclick="aprobarDocumento()"><img src="../imagenes/visto bueno.png"> Aprobar</button>
+                <button class="btn-rechazar" onclick="rechazarDocumento()"><img src="../imagenes/icono x.png"> Rechazar</button>
+                <button class="btn-cerrar-modal" onclick="cerrarModal()">Cerrar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="../javascript/gestion tutor.js"></script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comunicación - ULEAM</title>
+    <link rel="stylesheet" href="../css/estructura pagina/base.css">
+    <link rel="stylesheet" href="../css/estructura pagina/header.css">
+    <link rel="stylesheet" href="../css/estructura pagina/contenido.css">
+    <link rel="stylesheet" href="../css/comunicacion.css">
+    <link rel="stylesheet" href="../css/componentes/mensajes.css">
+    <link rel="stylesheet" href="../css/formularios/botones comunicacion.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo-section">
+                <div class="logo">
+                    <img src="../imagenes/logo uleam.png" alt="Logo ULEAM">
+                </div>
+            </div>
+            <div class="title-section">
+                <h1 class="main-title">Practicas Pre-Profesionales</h1>
+            </div>
+            <div class="carnet">
+                <img src ="../imagenes/icono admin.png">
+            </div>
+            <div class="icono_puerta">
+                <img src="../imagenes/salida puerta.png" alt="Puerta">
+            </div>
+        </header>
+
+        <main class="contenido">
+            <h2 class="titulo-comunicacion">Comunicación con estudiantes</h2>
+
+            <form id="formularioComunicacion" class="formulario-comunicacion">
+                
+                <div class="campo-comunicacion">
+                    <label for="destinatario" class="label-comunicacion">Para:</label>
+                    <div style="display: flex; gap: 15px; align-items: center; width: 100%;">
+                        <input type="text" id="destinatario" name="destinatario" class="input-comunicacion" placeholder="Nombre del estudiante o correo electrónico" required style="flex: 1;">
+                        <button type="button" class="boton-todos" onclick="enviarATodos()">
+                            <img src="../imagenes/icono megafono.png"> Todos los estudiantes
+                        </button>
+                    </div>
+                </div>
+
+                <div class="campo-comunicacion">
+                    <label for="asunto" class="label-comunicacion">Asunto:</label>
+                    <input type="text" id="asunto" name="asunto" class="input-comunicacion" placeholder="Escribe el asunto del mensaje" required>
+                </div>
+
+                <div class="campo-mensaje">
+                    <textarea id="mensaje" name="mensaje" class="textarea-mensaje" placeholder="Escribir un mensaje" required></textarea>
+                </div>
+
+                <div class="botones-comunicacion">
+                    <button type="submit" class="boton-enviar">
+                        <img src="../imagenes/icono de enviar.png" alt="Enviar">
+                        Enviar
+                    </button>
+                    <button type="button" class="boton-adjuntar" onclick="document.getElementById('archivoAdjunto').click()">
+                        <img src="../imagenes/icono clip.png" alt="Adjuntar">
+                        Adjuntar Archivo
+                    </button>
+                    <button type="button" class="boton-eliminar" onclick="limpiarFormulario()">
+                        <img src="../imagenes/icono x negra.png" alt="Eliminar">
+                        Eliminar
+                    </button>
+                </div>
+
+                <input type="file" id="archivoAdjunto" name="archivoAdjunto" hidden accept=".pdf,.doc,.docx,.jpg,.jpeg,.png">
+                <div id="archivoSeleccionado" class="archivo-seleccionado"></div>
+            </form>
+
+            <div class="mensaje-confirmacion" id="mensajeExito" style="display: none;">
+                <p><img src="../imagenes/visto bueno.png" alt="Visto"> Mensaje enviado exitosamente</p>
+            </div>
+        </main>
+    </div>
+    <script src="../javascript/comunicacion.js"></script>
+</body>
+</html>

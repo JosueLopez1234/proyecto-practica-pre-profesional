@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evaluación del Estudiante - Tutor Académico</title>
+    <link rel="stylesheet" href="../css/estructura pagina/base.css">
+    <link rel="stylesheet" href="../css/estructura pagina/header.css">
+    <link rel="stylesheet" href="../css/estructura pagina/contenido.css">
+    <link rel="stylesheet" href="../css/evaluacion.css">
+    <link rel="stylesheet" href="../css/componentes/boton pdf.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo-section">
+                <div class="logo">
+                    <img src="../imagenes/logo uleam.png" alt="Logo ULEAM">
+                </div>
+            </div>
+            <div class="title-section">
+                <h1 class="main-title">Prácticas Pre-Profesionales</h1>
+            </div>
+            <div class="carnet">
+                <img src="../imagenes/icono admin.png" alt="Tutor">
+            </div>
+            <div class="icono_puerta">
+                <img src="../imagenes/salida puerta.png" alt="Cerrar sesión">
+            </div>
+        </header>
+
+        <main class="contenido">
+            <h2 class="titulo-evaluacion">Evaluación del Estudiante</h2>
+
+            <div class="contenedor-evaluacion">
+
+                <form id="formEvaluacionTutor">
+                    <div class="campo-evaluacion">
+                        <label class="label-evaluacion">Nombre del estudiante:</label>
+                        <input type="text" class="input-evaluacion" placeholder="Ingrese el nombre completo" required>
+                    </div>
+
+                    <div class="campo-evaluacion">
+                        <label class="label-evaluacion">Puntualidad:</label>
+                        <input type="number" class="input-evaluacion" min="0" max="10" placeholder="0-10" required>
+                    </div>
+
+                    <div class="campo-evaluacion">
+                        <label class="label-evaluacion">Cumplimiento de tareas:</label>
+                        <input type="number" class="input-evaluacion" min="0" max="10" placeholder="0-10" required>
+                    </div>
+
+                    <div class="campo-evaluacion">
+                        <label class="label-evaluacion">Responsabilidad:</label>
+                        <input type="number" class="input-evaluacion" min="0" max="10" placeholder="0-10" required>
+                    </div>
+
+                    <div class="campo-evaluacion">
+                        <label class="label-evaluacion">Trabajo en equipo:</label>
+                        <input type="number" class="input-evaluacion" min="0" max="10" placeholder="0-10" required>
+                    </div>
+
+                    <div class="campo-evaluacion">
+                        <label class="label-evaluacion">Comunicación:</label>
+                        <input type="number" class="input-evaluacion" min="0" max="10" placeholder="0-10" required>
+                    </div>
+
+                    <div class="campo-evaluacion observaciones">
+                        <label class="label-evaluacion">Observaciones:</label>
+                        <textarea class="input-evaluacion" rows="3" placeholder="Comentarios del tutor..." required></textarea>
+                    </div>
+
+                    <div class="campo-evaluacion calificacion-final">
+                        <label class="label-evaluacion">Calificación Final:</label>
+                        <input type="text" class="input-evaluacion destacado" id="calificacionFinal" readonly>
+                    </div>
+
+                    <div class="boton-pdf-container">
+                        <button type="button" class="btn-generar-pdf-eval" onclick="calcularPromedio()">
+                            Calcular Promedio
+                        </button>
+
+                        <button type="button" class="btn-generar-pdf-eval" onclick="generarPDFEvaluacion()">
+                            <img src="../imagenes/icono pdf.png" alt="PDF">
+                            Generar PDF
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <div class="mensaje-pdf-generado" id="mensajePdfGenerado" style="display: none;">
+                <p><img src="../imagenes/visto bueno.png" alt="Visto"> PDF generado exitosamente</p>
+            </div>
+        </main>
+    </div>
+
+    <script src="../javascript/evaluacion notas.js"> </script>
+</body>
+</html>

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel Tutor Empresarial - ULEAM</title>
+    <link rel="stylesheet" href="../css/estructura pagina/base.css">
+    <link rel="stylesheet" href="../css/estructura pagina/header.css">
+    <link rel="stylesheet" href="../css/estructura pagina/contenido.css">
+    <link rel="stylesheet" href="../css/componentes/botones tutor.css">
+    <link rel="stylesheet" href="../css/componentes/timeline.css">
+    <link rel="stylesheet" href="../css/componentes/ventanas.css">
+    <link rel="stylesheet" href="../css/componentes/barra de progreso.css">
+    <link rel="stylesheet" href="../css/pagina totur.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo-section">
+                <div class="logo">
+                    <img src="../imagenes/logo uleam.png" alt="Logo ULEAM">
+                </div>
+            </div>
+            <div class="title-section">
+                <h1 class="main-title">Practicas Pre-Profesionales</h1>
+            </div>
+            <div class="carnet">
+                <img src="../imagenes/imagen tutor empresarial.jpg" alt="Carnet_Usuario">
+            </div>
+            <div class="icono_puerta">
+                <img src="../imagenes/salida puerta.png" alt="Puerta">
+            </div>
+        </header>
+
+        <main class="contenido">
+            <h2 class="bienvenido">Bienvenido, Ing. Carlos Mero</h2>
+            <p style="font-size: 16px; color: #555; font-style: italic; margin-bottom: 30px;">
+                 Tutor Empresarial - Empresa ElectroBriones
+            </p>
+
+            <!-- Estadísticas del Tutor Empresarial -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>Practicantes Activos</h3>
+                    <div class="value">4</div>
+                </div>
+                <div class="stat-card">
+                    <h3>Actividades Registradas</h3>
+                    <div class="value">28</div>
+                </div>
+                <div class="stat-card">
+                    <h3>Actividades Pendientes</h3>
+                    <div class="value">6</div>
+                </div>
+                <div class="stat-card">
+                    <h3>Horas Supervisadas</h3>
+                    <div class="value">560</div>
+                </div>
+            </div>
+
+            <!-- Botones de Acción para Tutor Empresarial -->
+            <div class="seccion-boton">
+                <button class="action-boton" onclick="window.location.href='../html empresarial/actividades empresarial.html'">
+                    <img src="../imagenes/icono documentos.png"> Registrar Actividad
+                </button>
+                <button class="action-boton" onclick="window.location.href='../html tutor/comunicacion a estudiante.html'">
+                    <img src="../imagenes/comunicacion 1.png">  Comunicaciones
+                </button>
+                <button class="action-boton" onclick="window.location.href='../html empresarial/informe desempeño.html'">
+                    <img src="../imagenes/icono rendimiento.png"> Informes de Desempeño
+                </button>
+            </div>
+
+            <!-- Practicantes a Cargo -->
+            <div class="students-section">
+                <h3 class="section-title">Practicantes en mi empresa</h3>
+                <div class="students-grid">
+                    <div class="student-card" onclick="showStudentDetails('Eduardo Josue López López')">
+                        <div class="student-header">
+                            <div class="student-avatar">EL</div>
+                            <div class="student-info">
+                                <h4>Eduardo Josue López López</h4>
+                                <p>Área: Mantenimiento Eléctrico</p>
+                            </div>
+                        </div>
+                        <div class="student-details">
+                            <div class="detail-item">
+                                <div class="detail-label">Horas</div>
+                                <div class="detail-value">120/240</div>
+                            </div>
+                            <div class="detail-item">
+                                <div class="detail-label">Desempeño</div>
+                                <div class="detail-value"> Excelente</div>
+                            </div>
+                        </div>
+                        <div class="progress-mini">
+                            <div class="progress-mini-fill" style="width: 50%"></div>
+                        </div>
+                    </div>
+
+                    <div class="student-card" onclick="showStudentDetails('Andrea Salazar')">
+                        <div class="student-header">
+                            <div class="student-avatar">AS</div>
+                            <div class="student-info">
+                                <h4>Andrea Salazar Mendoza</h4>
+                                <p>Área: Soporte Técnico</p>
+                            </div>
+                        </div>
+                        <div class="student-details">
+                            <div class="detail-item">
+                                <div class="detail-label">Horas</div>
+                                <div class="detail-value">95/240</div>
+                            </div>
+                            <div class="detail-item">
+                                <div class="detail-label">Desempeño</div>
+                                <div class="detail-value"> Muy Bueno</div>
+                            </div>
+                        </div>
+                        <div class="progress-mini">
+                            <div class="progress-mini-fill" style="width: 40%"></div>
+                        </div>
+                    </div>
+
+                    <div class="student-card" onclick="showStudentDetails('Jorge Mendoza')">
+                        <div class="student-header">
+                            <div class="student-avatar">JM</div>
+                            <div class="student-info">
+                                <h4>Jorge Mendoza Castro</h4>
+                                <p>Área: Instalaciones</p>
+                            </div>
+                        </div>
+                        <div class="student-details">
+                            <div class="detail-item">
+                                <div class="detail-label">Horas</div>
+                                <div class="detail-value">150/240</div>
+                            </div>
+                            <div class="detail-item">
+                                <div class="detail-label">Desempeño</div>
+                                <div class="detail-value"> Excelente</div>
+                            </div>
+                        </div>
+                        <div class="progress-mini">
+                            <div class="progress-mini-fill" style="width: 62%"></div>
+                        </div>
+                    </div>
+
+                    <div class="student-card" onclick="showStudentDetails('Karla Vera')">
+                        <div class="student-header">
+                            <div class="student-avatar">KV</div>
+                            <div class="student-info">
+                                <h4>Karla Vera Zambrano</h4>
+                                <p>Área: Control de Calidad</p>
+                            </div>
+                        </div>
+                        <div class="student-details">
+                            <div class="detail-item">
+                                <div class="detail-label">Horas</div>
+                                <div class="detail-value">110/240</div>
+                            </div>
+                            <div class="detail-item">
+                                <div class="detail-label">Desempeño</div>
+                                <div class="detail-value"> Bueno</div>
+                            </div>
+                        </div>
+                        <div class="progress-mini">
+                            <div class="progress-mini-fill" style="width: 46%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Actividades Registradas Recientemente -->
+            <div class="activities-section">
+                <h3 class="section-title">Actividades registradas recientemente</h3>
+                <div class="activity-item">
+                    <div class="activity-icon"></div>
+                    <div class="activity-content">
+                        <div class="activity-title">Eduardo López - Mantenimiento de cables de alta tensión</div>
+                        <div class="activity-date">Lunes, 13 de octubre 2025 - 8:00 AM a 12:00 PM (4 horas)</div>
+                    </div>
+                </div>
+                <div class="activity-item">
+                    <div class="activity-icon"></div>
+                    <div class="activity-content">
+                        <div class="activity-title">Andrea Salazar - Soporte técnico a clientes corporativos</div>
+                        <div class="activity-date">Lunes, 13 de octubre 2025 - 9:00 AM a 1:00 PM (4 horas)</div>
+                    </div>
+                </div>
+                <div class="activity-item">
+                    <div class="activity-icon"></div>
+                    <div class="activity-content">
+                        <div class="activity-title">Jorge Mendoza - Instalación eléctrica en edificio comercial</div>
+                        <div class="activity-date">Viernes, 10 de octubre 2025 - 8:00 AM a 5:00 PM (8 horas)</div>
+                    </div>
+                </div>
+                <div class="activity-item">
+                    <div class="activity-icon"></div>
+                    <div class="activity-content">
+                        <div class="activity-title">Karla Vera - Inspección de equipos de control</div>
+                        <div class="activity-date">Jueves, 9 de octubre 2025 - 2:00 PM a 5:00 PM (3 horas)</div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Modal -->
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <h3 class="modal-header" id="modalTitle">Detalles del Practicante</h3>
+            <div id="modalText"></div>
+            <button class="close-btn" onclick="closeModal()">Cerrar</button>
+        </div>
+    </div>
+
+    <script> src="../javascript/empresarial.js"</script>
+</body>
+</html>

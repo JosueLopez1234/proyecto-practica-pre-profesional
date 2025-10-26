@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrar Actividad - ULEAM</title>
+    <link rel="stylesheet" href="../css/estructura pagina/base.css">
+    <link rel="stylesheet" href="../css/estructura pagina/header.css">
+    <link rel="stylesheet" href="../css/estructura pagina/contenido.css">
+    <link rel="stylesheet" href="../css/formularios/botones formulario.css">
+    <link rel="stylesheet" href="../css/actividades.css">
+    <link rel="stylesheet" href="../css/componentes/mensajes.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo-section">
+                <div class="logo">
+                    <img src="../imagenes/logo uleam.png" alt="Logo ULEAM">
+                </div>
+            </div>
+            <div class="title-section">
+                <h1 class="main-title">Practicas Pre-Profesionales</h1>
+            </div>
+            <div class="carnet">
+                <img src="../imagenes/icono admin.png" alt="Carnet_Usuario">
+            </div>
+            <div class="icono_puerta">
+                <img src="../imagenes/salida puerta.png" alt="Puerta">
+            </div>
+        </header>
+
+        <main class="contenido">
+            <h2 class="bienvenido">Registrar Actividad del Practicante</h2>
+
+            <div class="campo-info">
+                <p><strong>Tutor Empresarial:</strong> Ing. Carlos Mero</p>
+                <p><strong>Empresa:</strong> ElectroBriones</p>
+            </div>
+
+            <form id="formActividad" class="form-actividad">
+                
+                <!-- Selección de Practicante -->
+                <div class="campo-formulario">
+                    <label for="practicante" class="label-formulario">Practicante *</label>
+                    <select id="practicante" name="practicante" class="select-formulario" required>
+                        <option value="">Seleccionar practicante</option>
+                        <option value="eduardo_lopez">Eduardo Josue López López - Mantenimiento Eléctrico</option>
+                        <option value="andrea_salazar">Andrea Salazar Mendoza - Soporte Técnico</option>
+                        <option value="jorge_mendoza">Jorge Mendoza Castro - Instalaciones</option>
+                        <option value="karla_vera">Karla Vera Zambrano - Control de Calidad</option>
+                    </select>
+                </div>
+
+                <!-- Fecha y Horas -->
+                <div class="campo-doble">
+                    <div class="campo-formulario">
+                        <label for="fecha" class="label-formulario">Fecha *</label>
+                        <input type="date" id="fecha" name="fecha" class="input-formulario" required>
+                    </div>
+                    <div class="campo-formulario">
+                        <label for="horas" class="label-formulario">Horas trabajadas *</label>
+                        <input type="number" id="horas" name="horas" class="input-formulario" min="1" max="12" placeholder="Ej: 4" required>
+                    </div>
+                </div>
+
+                <!-- Horario -->
+                <div class="campo-doble">
+                    <div class="campo-formulario">
+                        <label for="horaInicio" class="label-formulario">Hora de inicio *</label>
+                        <input type="time" id="horaInicio" name="horaInicio" class="input-formulario" required>
+                    </div>
+                    <div class="campo-formulario">
+                        <label for="horaFin" class="label-formulario">Hora de fin *</label>
+                        <input type="time" id="horaFin" name="horaFin" class="input-formulario" required>
+                    </div>
+                </div>
+
+                <!-- Área de Trabajo -->
+                <div class="campo-formulario">
+                    <label for="area" class="label-formulario">Área de trabajo *</label>
+                    <select id="area" name="area" class="select-formulario" required>
+                        <option value="">Seleccionar área</option>
+                        <option value="mantenimiento">Mantenimiento Eléctrico</option>
+                        <option value="soporte">Soporte Técnico</option>
+                        <option value="instalaciones">Instalaciones</option>
+                        <option value="control_calidad">Control de Calidad</option>
+                        <option value="ventas">Ventas y Atención al Cliente</option>
+                        <option value="logistica">Logística</option>
+                        <option value="administracion">Administración</option>
+                    </select>
+                </div>
+
+                <!-- Tipo de Actividad -->
+                <div class="campo-formulario">
+                    <label for="tipoActividad" class="label-formulario">Tipo de actividad *</label>
+                    <select id="tipoActividad" name="tipoActividad" class="select-formulario" required>
+                        <option value="">Seleccionar tipo</option>
+                        <option value="mantenimiento_equipos">Mantenimiento de equipos</option>
+                        <option value="instalacion">Instalación eléctrica</option>
+                        <option value="reparacion">Reparación</option>
+                        <option value="inspeccion">Inspección técnica</option>
+                        <option value="atencion_cliente">Atención a clientes</option>
+                        <option value="documentacion">Documentación técnica</option>
+                        <option value="capacitacion">Capacitación</option>
+                        <option value="otros">Otros</option>
+                    </select>
+                </div>
+
+                <!-- Título de la Actividad -->
+                <div class="campo-formulario">
+                    <label for="titulo" class="label-formulario">Título de la actividad *</label>
+                    <input type="text" id="titulo" name="titulo" class="input-formulario" 
+                           placeholder="Ej: Mantenimiento preventivo de transformadores" required>
+                </div>
+
+                <!-- Descripción -->
+                <div class="campo-formulario">
+                    <label for="descripcion" class="label-formulario">Descripción detallada *</label>
+                    <textarea id="descripcion" name="descripcion" class="textarea-formulario" 
+                              placeholder="Describe las tareas realizadas, herramientas utilizadas, resultados obtenidos, etc." required></textarea>
+                </div>
+
+                <!-- Competencias Desarrolladas -->
+                <div class="campo-formulario">
+                    <label for="competencias" class="label-formulario">Competencias desarrolladas</label>
+                    <textarea id="competencias" name="competencias" class="textarea-formulario" 
+                              placeholder="Ej: Trabajo en equipo, resolución de problemas, manejo de herramientas especializadas, etc." 
+                              style="min-height: 100px;"></textarea>
+                </div>
+
+                <!-- Observaciones -->
+                <div class="campo-formulario">
+                    <label for="observaciones" class="label-formulario">Observaciones del supervisor</label>
+                    <textarea id="observaciones" name="observaciones" class="textarea-formulario" 
+                              placeholder="Comentarios adicionales sobre el desempeño del practicante" 
+                              style="min-height: 100px;"></textarea>
+                </div>
+
+                <!-- Botones -->
+                <div class="botones-formulario">
+                    <button type="submit" class="boton-enviar"><img src="../imagenes/visto bueno.png"> Registrar Actividad</button>
+                    <button type="button" class="boton-cancelar" onclick="window.history.back()"><img src="../imagenes/icono x.png"> Cancelar</button>
+                </div>
+            </form>
+
+            <div class="mensaje-confirmacion" id="mensajeExito">
+                <img src="../imagenes/visto bueno.png"> Actividad registrada exitosamente
+            </div>
+        </main>
+    </div>
+
+    <script src="../javascript/actividades.js"> </script>
+</body>
+</html>

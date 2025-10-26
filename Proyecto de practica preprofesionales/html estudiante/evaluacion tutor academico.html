@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evaluación Tutor Académico - ULEAM</title>
+    <link rel="stylesheet" href="../css/estructura pagina/base.css">
+    <link rel="stylesheet" href="../css/estructura pagina/header.css">
+    <link rel="stylesheet" href="../css/estructura pagina/contenido.css">
+    <link rel="stylesheet" href="../css/evaluacion.css">
+    <link rel="stylesheet" href="../css/componentes/boton pdf.css">
+    <link rel="stylesheet" href="../css/componentes/mensajes.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo-section">
+                <div class="logo">
+                    <img src="../imagenes/logo uleam.png" alt="Logo ULEAM">
+                </div>
+            </div>
+            <div class="title-section">
+                <h1 class="main-title">Practicas Pre-Profesionales</h1>
+            </div>
+            <div class="carnet">
+                <img src="../imagenes/imagen eduardo.jpg" alt="Carnet_Usuario">
+            </div>
+            <div class="icono_puerta">
+                <img src="../imagenes/salida puerta.png" alt="Puerta">
+            </div>
+        </header>
+
+        <main class="contenido">
+            <h2 class="titulo-evaluacion">Evaluación tutor Académico</h2>
+
+            <div class="contenedor-evaluacion">
+                
+                <div class="campo-evaluacion">
+                    <span class="label-evaluacion">Puntualidad:</span>
+                    <span class="valor-evaluacion">10/10</span>
+                </div>
+
+                <div class="campo-evaluacion">
+                    <span class="label-evaluacion">Cumplimiento:</span>
+                    <span class="valor-evaluacion">9/10</span>
+                </div>
+
+                <div class="campo-evaluacion">
+                    <span class="label-evaluacion">Responsabilidad:</span>
+                    <span class="valor-evaluacion">10/10</span>
+                </div>
+
+                <div class="campo-evaluacion">
+                    <span class="label-evaluacion">Trabajo en equipos:</span>
+                    <span class="valor-evaluacion">9/10</span>
+                </div>
+
+                <div class="campo-evaluacion observaciones">
+                    <span class="label-evaluacion">Observaciones:</span>
+                    <span class="valor-evaluacion">Buen desempeño y responsabilidad constante</span>
+                </div>
+
+                <div class="campo-evaluacion calificacion-final">
+                    <span class="label-evaluacion">Calificación Final:</span>
+                    <span class="valor-evaluacion destacado">9.5/10</span>
+                </div>
+
+                <div class="boton-pdf-container">
+                    <button class="btn-generar-pdf-eval" onclick="generarPDFEvaluacion()">
+                        <img src="../imagenes/icono pdf.png" alt="PDF">
+                        Generar PDF
+                    </button>
+                </div>
+            </div>
+
+            <div class="mensaje-confirmacion" id="mensajePdfGenerado" style="display: none;">
+                <p> <img src="../imagenes/visto bueno.png"> PDF generado exitosamente</p>
+            </div>
+        </main>
+    </div>
+
+    <script src="../javascript/evaluacion.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+.filtros-section {
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            align-items: end;
+        }
+
+        .filtro-campo {
+            flex: 1;
+            min-width: 200px;
+        }
+
+        .filtro-label {
+            display: block;
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+
+        .filtro-select {
+            width: 100%;
+            padding: 10px 15px;
+            border: 2px solid #e8e8e8;
+            border-radius: 8px;
+            font-size: 15px;
+            cursor: pointer;
+            transition: border 0.3s;
+        }
+
+        .filtro-select:focus {
+            outline: none;
+            border-color: #e74c3c;
+        }

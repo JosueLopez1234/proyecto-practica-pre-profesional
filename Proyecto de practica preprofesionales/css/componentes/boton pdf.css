@@ -1,0 +1,61 @@
+/* Botón generar PDF */
+.boton-pdf-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.btn-generar-pdf-eval {
+    background: linear-gradient(135deg, #ff6b6b 0%, #e74c3c 100%);
+    color: white;
+    border: none;
+    padding: 18px 60px;
+    border-radius: 35px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.3s;
+    box-shadow: 0 6px 20px rgba(231, 76, 60, 0.4);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.btn-generar-pdf-eval:hover {
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 8px 25px rgba(231, 76, 60, 0.5);
+}
+
+.btn-generar-pdf-eval img {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+    
+}
+
+/* Efecto de carga */
+.btn-generar-pdf-eval.generando {
+    pointer-events: none;
+    opacity: 0.7;
+    position: relative;
+}
+
+.btn-generar-pdf-eval.generando::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 24px;
+    height: 24px;
+    border: 3px solid white;
+    border-top-color: transparent;
+    border-radius: 50%;
+    animation: spinEval 0.8s linear infinite;
+}
+
+@keyframes spinEval {
+    to {
+        transform: translate(-50%, -50%) rotate(360deg);
+    }
+}

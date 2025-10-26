@@ -1,0 +1,128 @@
+/* ========================================
+   SISTEMA DE BARRAS DE PROGRESO UNIFICADO
+   ======================================== */
+
+/* Base común para todas las barras */
+.progress-bar,
+.barra-progreso-wrapper,
+.barra-grafico {
+    background: #ecf0f1;
+    border-radius: 4px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+/* ========================================
+   1. BARRA DE PROGRESO GRANDE (Principal)
+   ======================================== */
+.progress-section {
+    margin-bottom: 30px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 30px;
+    border-radius: 15px;
+    border: 2px solid #e74c3c;
+    position: relative;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #e74c3c 0%, #c0392b 100%);
+    width: 50%;
+    transition: width 0.5s ease;
+}
+
+.progress-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-weight: bold;
+    color: #2c3e50;
+    z-index: 10;
+}
+
+/* ========================================
+   2. BARRA DE PROGRESO MINI (Tablas)
+   ======================================== */
+.barra-progreso-wrapper {
+    width: 100%;
+    height: 8px;
+    margin-top: 5px;
+}
+
+.barra-progreso {
+    height: 100%;
+    background: linear-gradient(90deg, #27ae60 0%, #229954 100%);
+    border-radius: 4px;
+    transition: width 0.3s;
+}
+
+/* ========================================
+   3. BARRA DE GRÁFICO (Vertical)
+   ======================================== */
+.barra-wrapper {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.barra-grafico {
+    width: 100%;
+    background: linear-gradient(180deg, #e74c3c 0%, #c0392b 100%);
+    border-radius: 8px 8px 0 0;
+    position: relative;
+}
+
+.barra-grafico:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(231, 76, 60, 0.3);
+}
+
+.barra-valor {
+    position: absolute;
+    top: -25px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+.barra-label {
+    font-size: 13px;
+    color: #555;
+    font-weight: 600;
+    text-align: center;
+}
+
+/* ========================================
+   VARIANTES DE COLOR (Opcional)
+   ======================================== */
+
+/* Barra roja (por defecto) */
+.progress-fill.rojo,
+.barra-grafico.rojo {
+    background: linear-gradient(90deg, #e74c3c 0%, #c0392b 100%);
+}
+
+/* Barra verde */
+.progress-fill.verde,
+.barra-progreso.verde {
+    background: linear-gradient(90deg, #27ae60 0%, #229954 100%);
+}
+
+/* Barra azul */
+.progress-fill.azul,
+.barra-progreso.azul {
+    background: linear-gradient(90deg, #3498db 0%, #2980b9 100%);
+}
+
+/* Barra naranja */
+.progress-fill.naranja,
+.barra-progreso.naranja {
+    background: linear-gradient(90deg, #f39c12 0%, #e67e22 100%);
+}

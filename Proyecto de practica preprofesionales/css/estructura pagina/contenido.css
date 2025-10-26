@@ -1,0 +1,63 @@
+/* Estilos del contenido principal */
+.contenido {
+    padding: 40px;
+}
+
+.bienvenido {
+    font-size: 24px;
+    font-weight: bold;
+    color: #2c3e50;
+    margin-bottom: 25px;
+}
+
+/* Grid de información */
+.info-grid {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.info-label {
+    font-weight: bold;
+    color: #2c3e50;
+    font-size: 18px;
+}
+
+.info-value {
+    font-style: italic;
+    color: #555;
+    font-size: 18px;
+}
+
+.info-value-with-email {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-style: italic;
+    font-size: 18px;
+    color: #555;
+}
+
+.tutor-name {
+    font-style: italic;
+    color: #555;
+}
+
+.tutor-email {
+    font-style: normal;
+    color: #e74c3c;
+    font-size: 14px;
+    background: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    border: 1.5px solid #e74c3c;
+    font-weight: normal;
+    transition: background 0.3s, color 0.3s;
+}
+
+.tutor-email:hover {
+    background: #e74c3c;
+    color: white;
+    cursor: pointer;
+}

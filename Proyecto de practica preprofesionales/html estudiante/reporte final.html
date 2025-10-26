@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reporte Final - ULEAM</title>
+    <link rel="stylesheet" href="../css/estructura pagina/base.css">
+    <link rel="stylesheet" href="../css/estructura pagina/header.css">
+    <link rel="stylesheet" href="../css/estructura pagina/contenido.css">
+    <link rel="stylesheet" href="../css/reporte.css">
+    <link rel="stylesheet" href="../css/componentes/boton pdf.css">
+    <link rel="stylesheet" href="../css/formularios/botones formulario.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo-section">
+                <div class="logo">
+                    <img src="../imagenes/logo uleam.png" alt="Logo ULEAM">
+                </div>
+            </div>
+            <div class="title-section">
+                <h1 class="main-title">Practicas Pre-Profesionales</h1>
+            </div>
+            <div class="carnet">
+                <img src="../imagenes/imagen eduardo.jpg" alt="Carnet_Usuario">
+            </div>
+            <div class="icono_puerta">
+                <img src="../imagenes/salida puerta.png" alt="Puerta">
+            </div>
+        </header>
+
+        <main class="contenido">
+            <h2 class="titulo-reporte">Reporte final de practicas</h2>
+
+            <div class="formulario-reporte" id="reporteContenido">
+                
+                <div class="info-reporte">
+                    <div class="campo-reporte">
+                        <span class="label-reporte">Empresa:</span>
+                        <span class="valor-reporte">Empresa ElectroBriones</span>
+                    </div>
+
+                    <div class="campo-reporte">
+                        <span class="label-reporte">Tutor:</span>
+                        <span class="valor-reporte">Ing. Patricia Quiroz</span>
+                    </div>
+
+                    <div class="campo-reporte">
+                        <span class="label-reporte">Fecha de inicio:</span>
+                        <span class="valor-reporte">09/10/2025</span>
+                    </div>
+
+                    <div class="campo-reporte">
+                        <span class="label-reporte">Fecha fin:</span>
+                        <span class="valor-reporte">10/11/2025</span>
+                    </div>
+
+                    <div class="campo-reporte">
+                        <span class="label-reporte">Total de horas:</span>
+                        <span class="valor-reporte">240 horas</span>
+                    </div>
+                </div>
+
+                <div class="seccion-resumen">
+                    <label for="resumenFinal" class="label-resumen">Resumen Final:</label>
+                    <textarea id="resumenFinal" name="resumenFinal" class="textarea-resumen" placeholder="Escribe un resumen detallado de tu experiencia en las prácticas pre-profesionales, incluyendo aprendizajes, logros y conclusiones..." required></textarea>
+                </div>
+
+                <div class="botones-formulario">
+                    <button type="button" class="btn-generar-pdf-eval" onclick="generarPDF()">
+                        <img src="../imagenes/icono pdf.png" alt="PDF">
+                        Generar PDF
+                    </button>
+                    <button type="button" class="boton-cancelar" onclick="cancelarReporte()">
+                        <img src="../imagenes/icono x negra.png" alt="Cancelar">
+                        Cancelar
+                    </button>
+                </div>
+            </div>
+
+            <div class="mensaje-exito-reporte" id="mensajeExitoReporte" style="display: none;">
+                <p><img src="../imagenes/visto bueno.png" alt="Visto"> Reporte generado exitosamente</p>
+            </div>
+        </main>
+    </div>
+
+    <script src="../javascript/reporte.js"></script>
+</body>
+</html>

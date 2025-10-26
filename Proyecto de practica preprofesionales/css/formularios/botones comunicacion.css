@@ -1,0 +1,95 @@
+.botones-comunicacion {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+.boton-enviar,
+.boton-adjuntar,
+.boton-eliminar {
+    width: 200px;
+    height: 80px;
+    border: none;
+    border-radius: 40px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    color: white;
+}
+
+.boton-enviar {
+    background: linear-gradient(135deg, #ff6b6b 0%, #e74c3c 100%);
+    box-shadow: 0 6px 20px rgba(231, 76, 60, 0.4);
+}
+
+.boton-enviar:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(231, 76, 60, 0.5);
+}
+
+.boton-adjuntar {
+    background: linear-gradient(135deg, #ff8a65 0%, #ff6f4f 100%);
+    box-shadow: 0 6px 20px rgba(255, 111, 79, 0.4);
+}
+
+.boton-adjuntar:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(255, 111, 79, 0.5);
+}
+
+.boton-eliminar {
+    background: linear-gradient(135deg, #ff6b6b 0%, #e74c3c 100%);
+    box-shadow: 0 6px 20px rgba(231, 76, 60, 0.4);
+}
+
+.boton-eliminar:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(231, 76, 60, 0.5);
+}
+
+/* Iconos dentro de los botones */
+.boton-enviar img,
+.boton-adjuntar img,
+.boton-eliminar img {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+    filter: brightness(0) invert(1);
+}
+
+.boton-todos {
+            background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 4px 10px rgba(52, 152, 219, 0.3);
+            white-space: nowrap;
+        }
+
+        .boton-todos:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(52, 152, 219, 0.4);
+            background: linear-gradient(135deg, #5dade2 0%, #3498db 100%);
+        }
+
+        .boton-todos:active {
+            transform: translateY(0);
+        }
+.boton-todos img {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+    
+}

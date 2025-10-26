@@ -1,0 +1,174 @@
+/* Estilos para reporte final */
+
+.titulo-reporte {
+    font-size: 32px;
+    font-weight: bold;
+    color: #2c3e50;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.formulario-reporte {
+    max-width: 1000px;
+    margin: 0 auto;
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+}
+
+/* Información del reporte */
+.info-reporte {
+    margin-bottom: 40px;
+}
+
+.campo-reporte {
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    gap: 20px;
+    margin-bottom: 20px;
+    padding: 10px 0;
+    border-bottom: 1px solid #ecf0f1;
+}
+
+.label-reporte {
+    font-weight: bold;
+    color: #2c3e50;
+    font-size: 18px;
+}
+
+.valor-reporte {
+    font-style: italic;
+    color: #555;
+    font-size: 18px;
+}
+
+/* Sección de resumen */
+.seccion-resumen {
+    margin-bottom: 40px;
+}
+
+.label-resumen {
+    font-size: 20px;
+    font-weight: bold;
+    color: #2c3e50;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.textarea-resumen {
+    width: 100%;
+    min-height: 250px;
+    padding: 20px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    resize: vertical;
+    background: #f9f9f9;
+    transition: all 0.3s;
+}
+
+.textarea-resumen:focus {
+    outline: none;
+    border-color: #e74c3c;
+    background: white;
+    box-shadow: 0 0 0 3px rgba(231, 76, 60, 0.1);
+}
+
+.textarea-resumen::placeholder {
+    color: #aaa;
+    font-style: italic;
+}
+
+/* Mensaje de éxito */
+.mensaje-exito-reporte {
+    background: #27ae60;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 30px;
+    animation: fadeInReporte 0.5s;
+}
+
+@keyframes fadeInReporte {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Efecto de carga al generar PDF */
+.generando-pdf {
+    position: relative;
+    pointer-events: none;
+    opacity: 0.7;
+}
+
+.generando-pdf::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 30px;
+    height: 30px;
+    border: 3px solid white;
+    border-top-color: transparent;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: translate(-50%, -50%) rotate(360deg);
+    }
+}
+
+/* Estilo para impresión/PDF */
+@media print {
+    .header,
+    .botones-reporte,
+    .mensaje-exito-reporte {
+        display: none;
+    }
+    
+    .formulario-reporte {
+        box-shadow: none;
+        padding: 20px;
+    }
+    
+    .textarea-resumen {
+        border: 1px solid #ccc;
+        background: white;
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .campo-reporte {
+        grid-template-columns: 1fr;
+        gap: 5px;
+    }
+    
+    .formulario-reporte {
+        padding: 20px;
+    }
+    
+    .botones-reporte {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .btn-generar-pdf,
+    .btn-cancelar-reporte {
+        width: 100%;
+        max-width: 300px;
+    }
+}

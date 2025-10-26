@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de Tutor - ULEAM</title>
+    <link rel="stylesheet" href="../css/estructura pagina/base.css">
+    <link rel="stylesheet" href="../css/estructura pagina/header.css">
+    <link rel="stylesheet" href="../css/estructura pagina/contenido.css">
+    <link rel="stylesheet" href="../css/componentes/botones tutor.css">
+    <link rel="stylesheet" href="../css/componentes/timeline.css">
+    <link rel="stylesheet" href="../css/componentes/ventanas.css">
+    <link rel="stylesheet" href="../css/componentes/barra de progreso.css">
+    <link rel="stylesheet" href="../css/pagina totur.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo-section">
+                <div class="logo">
+                    <img src="../imagenes/logo uleam.png" alt="Logo ULEAM">
+                </div>
+            </div>
+            <div class="title-section">
+                <h1 class="main-title">Practicas Pre-Profesionales</h1>
+            </div>
+            <div class="carnet">
+                <img src="../imagenes/imagen eduardo.jpg" alt="Carnet_Usuario">
+            </div>
+            <div class="icono_puerta">
+                <img src="../imagenes/salida puerta.png" alt="Puerta">
+            </div>
+        </header>
+
+        <main class="contenido">
+            <h2 class="bienvenido">Bienvenido, Ing. Patricia Quiroz</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>Estudiantes Asignados</h3>
+                    <div class="value">12</div>
+                </div>
+                <div class="stat-card">
+                    <h3>Evaluaciones Pendientes</h3>
+                    <div class="value">3</div>
+                </div>
+                <div class="stat-card">
+                    <h3>Documentos por Revisar</h3>
+                    <div class="value">5</div>
+                </div>
+                <div class="stat-card">
+                    <h3>Mensajes sin Leer</h3>
+                    <div class="value">7</div>
+                </div>
+            </div>
+
+            <div class="seccion-boton">
+                <button class="action-boton" onclick="window.location.href='../html tutor/notas evaluacion tutor.html'">
+                    <img src="../imagenes/icono evaluaciones.png"> Evaluar Estudiantes
+                </button>
+                <button class="action-boton" onclick="window.location.href='../html tutor/interfaz documentos.html'">
+                    <img src="../imagenes/icono documentos.png"> Revisar Documentos
+                </button>
+                <button class="action-boton" onclick="window.location.href='../html tutor/comunicacion a estudiante.html'">
+                    <img src="../imagenes/comunicacion 1.png"> Comunicaciones
+                </button>
+            </div>
+
+            <div class="students-section">
+                <h3 class="section-title">Estudiantes a mi cargo</h3>
+                <div class="students-grid">
+                    <div class="student-card" onclick="showStudentDetails('Eduardo Josue López López')">
+                        <div class="student-header">
+                            <div class="student-avatar">EL</div>
+                            <div class="student-info">
+                                <h4>Eduardo Josue López López</h4>
+                                <p>Empresa ElectroBriones</p>
+                            </div>
+                        </div>
+                        <div class="student-details">
+                            <div class="detail-item">
+                                <div class="detail-label">Horas</div>
+                                <div class="detail-value">120/240</div>
+                            </div>
+                            <div class="detail-item">
+                                <div class="detail-label">Progreso</div>
+                                <div class="detail-value">50%</div>
+                            </div>
+                        </div>
+                        <div class="progress-mini">
+                            <div class="progress-mini-fill" style="width: 50%"></div>
+                        </div>
+                    </div>
+
+                    <div class="student-card" onclick="showStudentDetails('María Fernanda García')">
+                        <div class="student-header">
+                            <div class="student-avatar">MG</div>
+                            <div class="student-info">
+                                <h4>María Fernanda García</h4>
+                                <p>Empresa TechSolutions</p>
+                            </div>
+                        </div>
+                        <div class="student-details">
+                            <div class="detail-item">
+                                <div class="detail-label">Horas</div>
+                                <div class="detail-value">180/240</div>
+                            </div>
+                            <div class="detail-item">
+                                <div class="detail-label">Progreso</div>
+                                <div class="detail-value">75%</div>
+                            </div>
+                        </div>
+                        <div class="progress-mini">
+                            <div class="progress-mini-fill" style="width: 75%"></div>
+                        </div>
+                    </div>
+
+                    <div class="student-card" onclick="showStudentDetails('Carlos Andrés Moreira')">
+                        <div class="student-header">
+                            <div class="student-avatar">CM</div>
+                            <div class="student-info">
+                                <h4>Carlos Andrés Moreira</h4>
+                                <p>Empresa DataCorp</p>
+                            </div>
+                        </div>
+                        <div class="student-details">
+                            <div class="detail-item">
+                                <div class="detail-label">Horas</div>
+                                <div class="detail-value">60/240</div>
+                            </div>
+                            <div class="detail-item">
+                                <div class="detail-label">Progreso</div>
+                                <div class="detail-value">25%</div>
+                            </div>
+                        </div>
+                        <div class="progress-mini">
+                            <div class="progress-mini-fill" style="width: 25%"></div>
+                        </div>
+                    </div>
+
+                    <div class="student-card" onclick="showStudentDetails('Ana Patricia Cedeño')">
+                        <div class="student-header">
+                            <div class="student-avatar">AC</div>
+                            <div class="student-info">
+                                <h4>Ana Patricia Cedeño</h4>
+                                <p>Empresa InnovaLab</p>
+                            </div>
+                        </div>
+                        <div class="student-details">
+                            <div class="detail-item">
+                                <div class="detail-label">Horas</div>
+                                <div class="detail-value">200/240</div>
+                            </div>
+                            <div class="detail-item">
+                                <div class="detail-label">Progreso</div>
+                                <div class="detail-value">83%</div>
+                            </div>
+                        </div>
+                        <div class="progress-mini">
+                            <div class="progress-mini-fill" style="width: 83%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activities-section">
+                <h3 class="section-title">Actividades Recientes</h3>
+                <div class="activity-item">
+                    <div class="timeline-icon"><img src="../imagenes/icono evaluaciones.png"></div>
+                    <div class="activity-content">
+                        <div class="activity-title">Eduardo López registró nueva actividad</div>
+                        <div class="activity-date">Lunes, 13 de octubre 2025 - 10:30 AM</div>
+                    </div>
+                </div>
+                <div class="activity-item">
+                    <div class="timeline-icon"><img src="../imagenes/icono evaluaciones.png"></div>
+                    <div class="activity-content">
+                        <div class="activity-title">María García completó evaluación mensual</div>
+                        <div class="activity-date">Domingo, 12 de octubre 2025 - 4:15 PM</div>
+                    </div>
+                </div>
+                <div class="activity-item">
+                    <div class="timeline-icon"><img src="../imagenes/icono evaluaciones.png"></div>
+                    <div class="activity-content">
+                        <div class="activity-title">Carlos Moreira subió nuevo documento</div>
+                        <div class="activity-date">Sábado, 11 de octubre 2025 - 2:00 PM</div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <h3 class="modal-header" id="modalTitle">Título</h3>
+            <p id="modalText">Contenido del modal</p>
+            <button class="close-btn" onclick="closeModal()">Cerrar</button>
+        </div>
+    </div>
+    <script src="../javascript/script.js"></script>
+</body>
+</html>
